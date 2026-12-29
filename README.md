@@ -52,11 +52,15 @@ The CPU temperature, fan speeds and the lights of memory modules need the free d
 
 ## Update
 
-Download the new `SYNTRIX-Setup.exe` and start it. It is always the complete program. Your profiles, pictures and settings stay.
+SYNTRIX looks here once a day, downloads a new version and tells you. Press **Install** and then **Yes** in the question of Windows. Or press **Check for updates** on the page Settings at any time. Your profiles, pictures and settings stay.
+
+- Every update has two signatures, ECDSA P-384 and the post-quantum ML-DSA-65. A file that was changed or comes from somebody else is not used. Windows versions before 11 24H2 can check only the first one.
+- Without the internet on that PC: download `SYNTRIX-Setup.exe` **and** `syntrix-update.json` of the same release into one folder, for example on a USB drive, and choose the installer under **Update from a file**.
+- Versions up to 0.15.2 cannot do this yet. Download the new `SYNTRIX-Setup.exe` once and start it.
 
 ## Privacy
 
-No account, no advertising, no statistics. Settings, pictures and logs stay on your PC. SYNTRIX does not connect to the internet, so it does not look for new versions by itself.
+No account, no advertising, no statistics. Settings, pictures and logs stay on your PC. SYNTRIX uses the internet only for its updates: it asks GitHub once a day for a new version. GitHub then sees your IP address, as every website does. The request contains no name of you, the program or the PC, no version and no cookie. Switch it off on the page Settings with "Update by itself". Then SYNTRIX connects only when you press the button.
 
 ## Licence
 
