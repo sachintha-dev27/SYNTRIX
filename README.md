@@ -60,6 +60,6 @@ No account, no advertising, no statistics. Settings, pictures and logs stay on y
 
 ## Licence
 
-SYNTRIX is free to use and closed source. The licence is shown before the installation, and the licences of the free libraries inside are in the program folder and in the window under Settings.
+SYNTRIX is free to use and closed source. The licence is shown before the installation, and the licences of the free libraries inside are in the file THIRD-PARTY-NOTICES.txt in the program folder.
 
 SYNTRIX is not made or supported by Nollie, Lian Li or Corsair. Their names belong to them.
