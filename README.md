@@ -56,7 +56,7 @@ SYNTRIX looks here once a day, downloads a new version and tells you. Press **In
 
 - Every update has two signatures, ECDSA P-384 and the post-quantum ML-DSA-65. A file that was changed or comes from somebody else is not used. Windows versions before 11 24H2 can check only the first one.
 - Without the internet on that PC: download `SYNTRIX-Setup.exe` **and** `syntrix-update.json` of the same release into one folder, for example on a USB drive, and choose the installer under **Update from a file**.
-- Versions up to 0.15.2 cannot do this yet. Download the new `SYNTRIX-Setup.exe` once and start it.
+- Versions before 0.16.0 cannot do this yet. Download the new `SYNTRIX-Setup.exe` once and start it.
 
 ## Privacy
 
