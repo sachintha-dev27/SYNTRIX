@@ -40,7 +40,7 @@ Other devices are not supported yet. SYNTRIX does not show what your PC does not
 2. Download `SYNTRIX-Setup.exe` from [Releases](../../releases/latest) and start it.
 3. Follow the wizard. .NET is included.
 
-Windows 10 version 2004 or later, or Windows 11, 64-bit. Tried on Windows 11 only.
+Windows 11, 64-bit. It may also run on Windows 10 from version 2004 on, but this was not tried.
 
 **Windows shows a warning**, because the installer has no paid signature. Every release names the SHA-256 of its file. Compare it before you start the file:
 
